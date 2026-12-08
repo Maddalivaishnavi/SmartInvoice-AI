@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+pymupdf
+pillow
+python-dotenv
+google-genai
+pytest
+httpx
